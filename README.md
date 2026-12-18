@@ -1,6 +1,6 @@
 # Lunaris — Lunar South Pole Mission Planning Suite
 
-Lunaris is a mission-analysis prototype for lunar south-pole operations, developed for the NASA Space Apps Challenge. It combines NASA Lunar Orbiter Laser Altimeter (LOLA) topography, SPICE-based Sun and Earth geometry, and a concise mission-control HUD to help teams explore terrain, illumination, communications, and landing constraints at a selected surface site.
+Lunaris is a mission-analysis prototype for lunar south-pole operations. It combines NASA Lunar Orbiter Laser Altimeter (LOLA) topography, SPICE-based Sun and Earth geometry, and a concise mission-control HUD to help teams explore terrain, illumination, communications, and landing constraints at a selected surface site.
 
 The application is a decision-support tool, not a landing-certification system. Its 40 m DEM cannot resolve hazards at lander-foot or rover-wheel scale.
 
